@@ -6,7 +6,7 @@
 Wakaf dari **Ba Alawi Masters Heritage Trust**, gratis dan terbuka untuk siapa saja dengan
 [SIL Open Font License 1.1](OFL.txt).
 
-**Versi terkini:** 1.612 (21 November 2026) · **Situs:** [turathnaskh.org](https://turathnaskh.org) · [fonts.maktaba.ws](https://fonts.maktaba.ws)
+**Versi terkini:** 1.613 (11 Desember 2026) · **Situs:** [turathnaskh.org](https://turathnaskh.org) · [fonts.maktaba.ws](https://fonts.maktaba.ws)
 
 Repo ini berisi berkas font dan dokumen persis seperti di paket rilis. Untuk mengunduh semuanya dalam satu berkas,
 pakai zip di halaman [Releases](../../releases).
