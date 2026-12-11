@@ -7,7 +7,7 @@
 **تراث نسخ** خط عربي على الطراز النسخي لكتابة كتب التراث ونشرها، وقفٌ من وقف السادة آل باعلوي التراثي
 (Ba Alawi Masters Heritage Trust)، مجاني ومفتوح للجميع بموجب [رخصة الخطوط المفتوحة SIL OFL 1.1](OFL.txt).
 
-**الإصدار الحالي:** 1.612 (21 نوفمبر 2026) · **الموقع:** [turathnaskh.org](https://turathnaskh.org) · [fonts.maktaba.ws](https://fonts.maktaba.ws)
+**الإصدار الحالي:** 1.613 (11 ديسمبر 2026) · **الموقع:** [turathnaskh.org](https://turathnaskh.org) · [fonts.maktaba.ws](https://fonts.maktaba.ws)
 
 يضم هذا المستودع ملفات الخط والوثائق كما هي في حزمة الإصدار. ولتنزيلها كلها في ملف واحد، استعمل ملف zip في صفحة
 [الإصدارات](../../releases).
